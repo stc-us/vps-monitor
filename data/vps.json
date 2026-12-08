@@ -114,15 +114,15 @@
   "deals": [
     {
       "country": "US + Singapore",
-      "deal": "$5.28/mo for first 24 mo",
-      "discount": "20%",
+      "deal": "$6.93/mo for first 24 mo",
+      "discount": "10%",
       "plan": "Cloud VPS 4",
       "provider": "Contabo",
-      "regular": "$6.60/mo",
-      "source": "Contabo live configurator, 6 Dec 2026",
+      "regular": "$7.70/mo",
+      "source": "Contabo live configurator, 8 Dec 2026",
       "status": "live",
       "url": "https://contabo.com/en-us/vps/cloud-vps-core-4",
-      "window": "No end date published — still orderable 6 Dec 2026"
+      "window": "Discount cut 20% -> 10% on 8 Dec 2026; no end date published"
     },
     {
       "country": "US only",
@@ -131,10 +131,10 @@
       "plan": "SSD VPS",
       "provider": "CloudCone",
       "regular": "",
-      "source": "hello.cloudcone.com, 6 Dec 2026",
+      "source": "hello.cloudcone.com, 8 Dec 2026",
       "status": "live",
       "url": "https://hello.cloudcone.com/",
-      "window": "Launched 25 Nov 2026, no end date published — Storage VPS (from $12.24/yr) out of stock 6 Dec; Cyber Monday sale ended 6 Dec"
+      "window": "Launched 25 Nov 2026, no end date published — Storage VPS (from $12.24/yr) out of stock 8 Dec; Cyber Monday sale ended 6 Dec"
     },
     {
       "country": "US (Phoenix, Boston)",
@@ -167,10 +167,10 @@
       "plan": "Promo VPS Saver (BF)",
       "provider": "DediRock",
       "regular": "$10.88/yr",
-      "source": "dedirock.com/black-friday, 3 Dec 2026",
+      "source": "dedirock.com/black-friday, 8 Dec 2026",
       "status": "live",
       "url": "https://dedirock.com/black-friday",
-      "window": "Black Friday page, checked 3 Dec 2026"
+      "window": "Black Friday page, checked 8 Dec 2026"
     },
     {
       "country": "US (New York)",
@@ -186,8 +186,8 @@
     }
   ],
   "meta": {
-    "currency_note": "Prices are list prices as of 6 Dec 2026. Annual prices are per year; monthly prices are per month.",
-    "last_checked": "2026-12-06",
+    "currency_note": "Prices are list prices as of 8 Dec 2026. Annual prices are per year; monthly prices are per month.",
+    "last_checked": "2026-12-08",
     "rules": "US / Singapore VPS for an individual customer (IC). Visa is best, UnionPay via a Chinese friend is OK; crypto-only deals count as unusable. A deal is only listed as live once verified on the provider's own page.",
     "site": "VPS Monitor",
     "sources": {
@@ -213,13 +213,13 @@
     },
     {
       "caveats": "Security incident 13–14 Nov 2026 — use a fresh password + 2FA. Non-EU locations +$1–$4/mo surcharge.",
-      "coupon": "None — 20% auto-applied at checkout",
+      "coupon": "None — 10% auto-applied at checkout (was 20% until 7 Dec 2026)",
       "name": "Contabo",
-      "notes": "BF page still says “Coming Soon” but the discount applies at checkout. Cloud VPS Plus 2 (23–30 Nov) is gone. No end date published for the lingering 20% discount.",
+      "notes": "Discount cut from 20% to 10% on 8 Dec 2026 (was $5.28/mo, $126.72 prepaid). BF page still says “Coming Soon” but the discount applies at checkout. Cloud VPS Plus 2 (23–30 Nov) is gone. No end date published for the lingering discount.",
       "payment": "Visa",
       "singapore": "Yes",
-      "specs": "Cloud VPS 4: 4 vCPU / 8 GB / 100 GB SSD, first 24 mo, then $6.60/mo; $126.72 prepaid 24 mo, no setup fee",
-      "starting_price": "$5.28/mo",
+      "specs": "Cloud VPS 4: 4 vCPU / 8 GB / 100 GB SSD, first 24 mo, then $7.70/mo; $166.32 prepaid 24 mo, no setup fee",
+      "starting_price": "$6.93/mo",
       "status": "live",
       "url": "https://contabo.com/en-us/vps/",
       "us": "Yes — New York, Seattle, St. Louis"
@@ -228,10 +228,10 @@
       "caveats": "Promo plans cannot be upgraded/swapped; most products non-refundable since Jun 2025.",
       "coupon": "BF-26 codes (e.g. BF-26-STOR-VPS-1), lifetime recurring",
       "name": "CloudCone",
-      "notes": "Black Friday launched 25 Nov 2026, no end date published; flash batches sell out in ~1 hr. Cyber Monday sale ended 6 Dec; BF Storage VPS (from $12.24/yr) out of stock 6 Dec — may restock.",
+      "notes": "Black Friday launched 25 Nov 2026, no end date published; flash batches sell out in ~1 hr. Cyber Monday sale ended 6 Dec; BF Storage VPS (from $12.24/yr) out of stock 8 Dec — may restock.",
       "payment": "Visa (cards, PayPal, Alipay)",
       "singapore": "No — US only",
-      "specs": "SSD VPS: 1 vCPU / 1 GB / 20 GB pure SSD / 3 TB, LA, $13.89/yr; Storage VPS from $12.24/yr out of stock 6 Dec; Premium SC2 $29.82/yr",
+      "specs": "SSD VPS: 1 vCPU / 1 GB / 20 GB pure SSD / 3 TB, LA, $13.89/yr; Storage VPS from $12.24/yr out of stock 8 Dec; Premium SC2 $29.82/yr",
       "starting_price": "$13.89/yr",
       "status": "live",
       "url": "https://hello.cloudcone.com/",
@@ -267,7 +267,7 @@
       "caveats": "Sale plans no-refund.",
       "coupon": "—",
       "name": "GreenCloud",
-      "notes": "No Black Friday 2026 — confirmed 16 Nov. Next watch: New Year promo.",
+      "notes": "No Black Friday 2026 — confirmed 16 Nov. No New Year 2027 sale announced (search 8 Dec). Next watch: New Year promo.",
       "payment": "Visa + UnionPay",
       "singapore": "Yes — SG DC1 + DC2",
       "specs": "Budget KVM: 1 vCPU / 1 GB / 15 GB; sale Premium EPYC KVM $25/yr in SG",
@@ -280,7 +280,7 @@
       "caveats": "Promo plans no-refund, no switching; APAC sells out.",
       "coupon": "—",
       "name": "HostHatch",
-      "notes": "Black Friday still not live on 3 Dec; BF 2025 ran to 29 Nov. SG sells out first.",
+      "notes": "Black Friday still not live on 8 Dec; BF 2025 ran to 29 Nov. SG sells out first.",
       "payment": "Visa (Stripe)",
       "singapore": "Yes",
       "specs": "Standing NVMe ~$40–$60/yr (2 vCPU / 4 GB / 60 GB); promo $29/yr; Storage 1 TB ~$60–$90/yr",
@@ -319,7 +319,7 @@
       "caveats": "Payment/IC/renewal unverified (checkout-gated).",
       "coupon": "—",
       "name": "ChicagoVPS",
-      "notes": "Price $9/yr VERIFIED on the provider's own store 6 Dec 2026 (BlackFriday Specials page; direct cart gid=9 redirects to reseller hosting). 768MB $0.75/mo, 12-mo cycle only, $9.00/yr total, $0 setup; 2GB $12.96/yr.",
+      "notes": "Price $9/yr VERIFIED on the provider’s own store 6 Dec 2026 and re-verified 8 Dec (BlackFriday Specials page). 768MB $0.75/mo, 12-mo cycle only, $9.00/yr total, $0 setup; 2GB $13.00/yr order summary.",
       "payment": "Visa (not yet verified — checkout-gated)",
       "singapore": "No",
       "specs": "BF Specials: 768 MB $9/yr (1 vCPU / 768 MB / 15 GB SSD / 20 TB, dedicated IPv4); 2 GB $13/yr",
@@ -345,7 +345,7 @@
       "caveats": "Limited stock, no end date published.",
       "coupon": "—",
       "name": "CloudServer",
-      "notes": "Flash $9/yr still listed 3 Dec (own LowEndTalk post 28 Nov); $11.99/yr BF still available. Renewal, stock and payment unverified.",
+      "notes": "Flash $9/yr still listed 8 Dec (own LowEndTalk post 28 Nov); $11.99/yr BF still available. Renewal, stock and payment unverified.",
       "payment": "Visa (not yet verified — checkout-gated)",
       "singapore": "No",
       "specs": "Flash: 1 GB $9/yr (1 vCPU / 1 GB / 20 GB SSD / 5 TB, dedicated IPv4); BF 1 GB $11.99/yr; 2 GB $25.99/yr; 4 GB $44.99/yr",
@@ -358,12 +358,12 @@
       "caveats": "NAT only — no dedicated IPv4, 20 ports, poor VPN fit. Entity risk: KhanWebHost LTD was dissolved 2023-12-26 and kept selling under that name — treat annual prepay as money at risk. Do NOT recommend for anything important.",
       "coupon": "—",
       "name": "KhanWebHost",
-      "notes": "BF page verified 28 Nov. The video's SG NAT $6.99/yr does NOT exist.",
+      "notes": "BF KVM deals ENDED 8 Dec 2026 (SG KVM 8 GB $10/mo gone); only shared hosting $5/yr and NAT VPS $5.50/yr remain in stock. The video’s SG NAT $6.99/yr does NOT exist.",
       "payment": "Unclear (crypto accepted, non-refundable)",
-      "singapore": "Yes — KVM 8 GB $10/mo (no SG NAT plan)",
-      "specs": "NAT VPS from $5.50/yr (256 MB LXC); 512 MB KVM NAT $7/yr; SG KVM 8 GB $10/mo ($100/yr)",
+      "singapore": "Was KVM 8 GB $10/mo — ENDED 8 Dec (no SG NAT plan)",
+      "specs": "NAT VPS from $5.50/yr (256 MB LXC); 512 MB KVM NAT $7/yr; SG KVM 8 GB $10/mo ENDED 8 Dec",
       "starting_price": "$5.50/yr",
-      "status": "live",
+      "status": "ended",
       "url": "https://khanwebhost.com/blackfriday",
       "us": "Yes — Texas, Canada, UK"
     }
