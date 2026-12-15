@@ -143,10 +143,10 @@
       "plan": "KVM 1",
       "provider": "Hostinger",
       "regular": "$11.99/mo renewal",
-      "source": "Hostinger VPS page",
-      "status": "live",
+      "source": "Hostinger VPS page, 15 Dec 2026",
+      "status": "ended",
       "url": "https://www.hostinger.com/pricing/vps-hosting",
-      "window": "19 Oct – 14 Dec 2026"
+      "window": "19 Oct – 14 Dec 2026 (ended; KVM 1 price unchanged 15 Dec)"
     },
     {
       "country": "US (LA, NY)",
@@ -186,8 +186,8 @@
     }
   ],
   "meta": {
-    "currency_note": "Prices are list prices as of 8 Dec 2026. Annual prices are per year; monthly prices are per month.",
-    "last_checked": "2026-12-08",
+    "currency_note": "Prices are list prices as of 15 Dec 2026. Annual prices are per year; monthly prices are per month.",
+    "last_checked": "2026-12-15",
     "rules": "US / Singapore VPS for an individual customer (IC). Visa is best, UnionPay via a Chinese friend is OK; crypto-only deals count as unusable. A deal is only listed as live once verified on the provider's own page.",
     "site": "VPS Monitor",
     "sources": {
@@ -239,14 +239,14 @@
     },
     {
       "caveats": "Weak sale: $6.49 is the same as the regular 24-mo price since 10 Oct; BF 2026 prices are higher than BF 2025 (+30% KVM 1).",
-      "coupon": "BLACKFRIDAY (may cut cart further)",
+      "coupon": "",
       "name": "Hostinger",
-      "notes": "Black Friday & Cyber Week 19 Oct – 14 Dec 2026.",
+      "notes": "Black Friday & Cyber Week ended 14 Dec 2026; KVM 1 still $6.49/mo (24-mo), KVM 2 $8.99/mo (checked 15 Dec).",
       "payment": "Visa (card/PayPal/crypto)",
       "singapore": "No for VPS (SG is shared/cloud only)",
-      "specs": "KVM 1: 1 vCPU / 4 GB / 50 GB NVMe, 24-mo term, renews $11.99/mo; KVM 2 $8.79/mo",
+      "specs": "KVM 1: 1 vCPU / 4 GB / 50 GB NVMe, 24-mo term, renews $11.99/mo; KVM 2 $8.99/mo",
       "starting_price": "$6.49/mo",
-      "status": "live",
+      "status": "ended",
       "url": "https://www.hostinger.com/pricing/vps-hosting",
       "us": "Yes — Phoenix, Boston (VPS)"
     },
