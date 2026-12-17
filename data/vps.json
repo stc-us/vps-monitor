@@ -151,14 +151,14 @@
     {
       "country": "US (LA, NY)",
       "deal": "$9/yr",
-      "discount": "Flash deal",
+      "discount": "Flash ended / not listed 17 Dec",
       "plan": "1 GB flash",
       "provider": "CloudServer",
       "regular": "$11.99/yr",
-      "source": "CloudServer's own LowEndTalk post, 28 Nov 2026",
-      "status": "live",
+      "source": "cloudserver.net store, 17 Dec 2026",
+      "status": "ended",
       "url": "https://cloudserver.net/",
-      "window": "28 Nov 2026, limited stock, no end date published"
+      "window": "28 Nov 2026 flash; BF category no longer listed 17 Dec 2026, cheapest 1GB $11.99/yr"
     },
     {
       "country": "US (LA, NY)",
@@ -183,11 +183,47 @@
       "status": "live",
       "url": "https://billing.chicagovps.net/index.php?rp=/store/blackfriday-specials",
       "window": "Verified 6 Dec 2026; 12-mo cycle only, $0 setup"
+    },
+    {
+      "country": "Japan (Tokyo)",
+      "deal": "¥25/mo",
+      "discount": "Out of stock 17 Dec",
+      "plan": "Tokyo Nano",
+      "provider": "YT.NET",
+      "regular": "Core ¥45/mo, Turbo ¥68/mo",
+      "source": "cloud.yt.net, 17 Dec 2026",
+      "status": "ended",
+      "url": "https://cloud.yt.net/server/jp-bgp",
+      "window": "Restocked low stock 16 Dec, out of stock again 17 Dec 2026"
+    },
+    {
+      "country": "Moldova (Chișinău)",
+      "deal": "€11/yr",
+      "discount": "Tier-R candidate",
+      "plan": "VPS Nano 512MB",
+      "provider": "AVAHost",
+      "regular": "",
+      "source": "ava.hosting, 16 Dec 2026",
+      "status": "live",
+      "url": "https://ava.hosting/vps/vps-nano/",
+      "window": "KVM, dedicated IPv4, unlimited @100 Mbps, Visa accepted; Christmas code unconfirmed"
+    },
+    {
+      "country": "Location not verified",
+      "deal": "$25/yr",
+      "discount": "2026 BF / End of Year Specials, 1GB (3 left 17 Dec)",
+      "plan": "1 GB",
+      "provider": "HostUS",
+      "regular": "2GB $35/yr, 4GB $60/yr, 8GB $110/yr",
+      "source": "my.hostus.us store, 17 Dec 2026",
+      "status": "live",
+      "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
+      "window": "End of Year specials, checked 17 Dec 2026"
     }
   ],
   "meta": {
-    "currency_note": "Prices are list prices as of 15 Dec 2026. Annual prices are per year; monthly prices are per month.",
-    "last_checked": "2026-12-15",
+    "currency_note": "Prices are list prices as of 17 Dec 2026. Annual prices are per year; monthly prices are per month.",
+    "last_checked": "2026-12-17",
     "rules": "US / Singapore VPS for an individual customer (IC). Visa is best, UnionPay via a Chinese friend is OK; crypto-only deals count as unusable. A deal is only listed as live once verified on the provider's own page.",
     "site": "VPS Monitor",
     "sources": {
@@ -342,15 +378,15 @@
       "us": "Yes — Los Angeles, Buffalo NY"
     },
     {
-      "caveats": "Limited stock, no end date published.",
+      "caveats": "Payment/renewal unverified — checkout-gated.",
       "coupon": "—",
       "name": "CloudServer",
-      "notes": "Flash $9/yr still listed 8 Dec (own LowEndTalk post 28 Nov); $11.99/yr BF still available. Renewal, stock and payment unverified.",
+      "notes": "BF $9/yr flash gone 17 Dec 2026 — BF store category no longer listed, cheapest Linux 1GB $11.99/yr. Payment still unverified.",
       "payment": "Visa (not yet verified — checkout-gated)",
       "singapore": "No",
-      "specs": "Flash: 1 GB $9/yr (1 vCPU / 1 GB / 20 GB SSD / 5 TB, dedicated IPv4); BF 1 GB $11.99/yr; 2 GB $25.99/yr; 4 GB $44.99/yr",
-      "starting_price": "$9/yr",
-      "status": "live",
+      "specs": "1 GB $11.99/yr; 2 GB $25.99/yr; 4 GB $44.99/yr (BF $9/yr flash no longer listed 17 Dec)",
+      "starting_price": "$11.99/yr",
+      "status": "none",
       "url": "https://cloudserver.net/",
       "us": "Yes — Los Angeles, New York"
     },
@@ -358,11 +394,11 @@
       "caveats": "NAT only — no dedicated IPv4, 20 ports, poor VPN fit. Entity risk: KhanWebHost LTD was dissolved 2023-12-26 and kept selling under that name — treat annual prepay as money at risk. Do NOT recommend for anything important.",
       "coupon": "—",
       "name": "KhanWebHost",
-      "notes": "BF KVM deals ENDED 8 Dec 2026 (SG KVM 8 GB $10/mo gone); only shared hosting $5/yr and NAT VPS $5.50/yr remain in stock. The video’s SG NAT $6.99/yr does NOT exist.",
+      "notes": "BF remaining-stock prices gone 17 Dec 2026: shared $20/$36/$48/yr, OVZ NAT from $6.99/yr. NAT-only + dissolved-entity risk.",
       "payment": "Unclear (crypto accepted, non-refundable)",
       "singapore": "Was KVM 8 GB $10/mo — ENDED 8 Dec (no SG NAT plan)",
-      "specs": "NAT VPS from $5.50/yr (256 MB LXC); 512 MB KVM NAT $7/yr; SG KVM 8 GB $10/mo ENDED 8 Dec",
-      "starting_price": "$5.50/yr",
+      "specs": "OVZ NAT from $6.99/yr (1GB); shared from $20/yr",
+      "starting_price": "$6.99/yr",
       "status": "ended",
       "url": "https://khanwebhost.com/blackfriday",
       "us": "Yes — Texas, Canada, UK"
