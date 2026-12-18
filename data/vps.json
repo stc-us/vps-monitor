@@ -187,43 +187,43 @@
     {
       "country": "Japan (Tokyo)",
       "deal": "¥25/mo",
-      "discount": "Out of stock 17 Dec",
+      "discount": "Out of stock 18 Dec",
       "plan": "Tokyo Nano",
       "provider": "YT.NET",
       "regular": "Core ¥45/mo, Turbo ¥68/mo",
-      "source": "cloud.yt.net, 17 Dec 2026",
+      "source": "cloud.yt.net, 18 Dec 2026",
       "status": "ended",
       "url": "https://cloud.yt.net/server/jp-bgp",
-      "window": "Restocked low stock 16 Dec, out of stock again 17 Dec 2026"
+      "window": "Restocked low stock 16 Dec, out of stock 17-18 Dec 2026"
     },
     {
       "country": "Moldova (Chișinău)",
-      "deal": "€11/yr",
+      "deal": "€9.90 first year with AVAXMAS (€11/yr list)",
       "discount": "Tier-R candidate",
       "plan": "VPS Nano 512MB",
       "provider": "AVAHost",
       "regular": "",
-      "source": "ava.hosting, 16 Dec 2026",
+      "source": "ava.hosting checkout, 18 Dec 2026",
       "status": "live",
       "url": "https://ava.hosting/vps/vps-nano/",
-      "window": "KVM, dedicated IPv4, unlimited @100 Mbps, Visa accepted; Christmas code unconfirmed"
+      "window": "KVM, dedicated IPv4, unlimited @100 Mbps, Visa accepted; AVAXMAS 10% one-time confirmed 18 Dec"
     },
     {
-      "country": "Location not verified",
-      "deal": "$25/yr",
-      "discount": "2026 BF / End of Year Specials, 1GB (3 left 17 Dec)",
+      "country": "Dallas/Atlanta/Chicago/LA/DC/London/Frankfurt/Amsterdam/Hong Kong",
+      "deal": "$18/yr",
+      "discount": "2026 BF / End of Year Specials, 1GB (2 left 18 Dec)",
       "plan": "1 GB",
       "provider": "HostUS",
-      "regular": "2GB $35/yr, 4GB $60/yr, 8GB $110/yr",
-      "source": "my.hostus.us store, 17 Dec 2026",
+      "regular": "2GB $36/yr, 4GB $65/yr, 6GB $84/yr",
+      "source": "my.hostus.us store, 18 Dec 2026",
       "status": "live",
       "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
-      "window": "End of Year specials, checked 17 Dec 2026"
+      "window": "End of Year specials, checked 18 Dec 2026; Card/PayPal/Alipay/UnionPay listed"
     }
   ],
   "meta": {
-    "currency_note": "Prices are list prices as of 17 Dec 2026. Annual prices are per year; monthly prices are per month.",
-    "last_checked": "2026-12-17",
+    "currency_note": "Prices are list prices as of 18 Dec 2026. Annual prices are per year; monthly prices are per month.",
+    "last_checked": "2026-12-18",
     "rules": "US / Singapore VPS for an individual customer (IC). Visa is best, UnionPay via a Chinese friend is OK; crypto-only deals count as unusable. A deal is only listed as live once verified on the provider's own page.",
     "site": "VPS Monitor",
     "sources": {
