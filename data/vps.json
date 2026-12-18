@@ -211,7 +211,7 @@
     {
       "country": "Dallas/Atlanta/Chicago/LA/DC/London/Frankfurt/Amsterdam/Hong Kong",
       "deal": "$18/yr",
-      "discount": "2026 BF / End of Year Specials, 1GB (2 left 18 Dec)",
+      "discount": "2026 BF / End of Year Specials, 1GB (1 left 18 Dec)",
       "plan": "1 GB",
       "provider": "HostUS",
       "regular": "2GB $36/yr, 4GB $65/yr, 6GB $84/yr",
@@ -219,6 +219,18 @@
       "status": "live",
       "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
       "window": "End of Year specials, checked 18 Dec 2026; Card/PayPal/Alipay/UnionPay listed"
+    },
+    {
+      "country": "Japan",
+      "deal": "¥14.99/mo",
+      "discount": "JPHyper-Lite, orderable 18 Dec",
+      "plan": "JPHyper-Lite 1vCPU/1.5GB/10GB/1TB",
+      "provider": "AkileCloud",
+      "regular": "",
+      "source": "akile.ai/vps/japan, 18 Dec 2026",
+      "status": "live",
+      "url": "https://akile.ai/vps/japan",
+      "window": "Order Now shown 18 Dec 2026; currency shown as ¥, payment unverified; page data updated 2026-11-27"
     }
   ],
   "meta": {
