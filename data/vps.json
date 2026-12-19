@@ -187,14 +187,14 @@
     {
       "country": "Japan (Tokyo)",
       "deal": "¥25/mo",
-      "discount": "Out of stock 18 Dec",
+      "discount": "Restocked 19 Dec, stock sufficient",
       "plan": "Tokyo Nano",
       "provider": "YT.NET",
       "regular": "Core ¥45/mo, Turbo ¥68/mo",
-      "source": "cloud.yt.net, 18 Dec 2026",
-      "status": "ended",
+      "source": "cloud.yt.net, 19 Dec 2026",
+      "status": "live",
       "url": "https://cloud.yt.net/server/jp-bgp",
-      "window": "Restocked low stock 16 Dec, out of stock 17-18 Dec 2026"
+      "window": "Out of stock 17-18 Dec, restocked 19 Dec 2026 stock sufficient; Core ¥45/mo, Turbo ¥68/mo"
     },
     {
       "country": "Moldova (Chișinău)",
@@ -211,14 +211,14 @@
     {
       "country": "Dallas/Atlanta/Chicago/LA/DC/London/Frankfurt/Amsterdam/Hong Kong",
       "deal": "$18/yr",
-      "discount": "2026 BF / End of Year Specials, 1GB (1 left 18 Dec)",
+      "discount": "2026 BF / End of Year Specials, 1GB SOLD OUT 19 Dec",
       "plan": "1 GB",
       "provider": "HostUS",
-      "regular": "2GB $36/yr, 4GB $65/yr, 6GB $84/yr",
-      "source": "my.hostus.us store, 18 Dec 2026",
-      "status": "live",
+      "regular": "2GB $36/yr (6), 4GB $65/yr (7), 6GB $84/yr (7)",
+      "source": "my.hostus.us store, 19 Dec 2026",
+      "status": "ended",
       "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
-      "window": "End of Year specials, checked 18 Dec 2026; Card/PayPal/Alipay/UnionPay listed"
+      "window": "1GB $18/yr sold out 19 Dec 2026 (was 1 left 18 Dec); other tiers still listed"
     },
     {
       "country": "Japan",
@@ -234,8 +234,8 @@
     }
   ],
   "meta": {
-    "currency_note": "Prices are list prices as of 18 Dec 2026. Annual prices are per year; monthly prices are per month.",
-    "last_checked": "2026-12-18",
+    "currency_note": "Prices are list prices as of 19 Dec 2026. Annual prices are per year; monthly prices are per month.",
+    "last_checked": "2026-12-19",
     "rules": "US / Singapore VPS for an individual customer (IC). Visa is best, UnionPay via a Chinese friend is OK; crypto-only deals count as unusable. A deal is only listed as live once verified on the provider's own page.",
     "site": "VPS Monitor",
     "sources": {
