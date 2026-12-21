@@ -187,14 +187,14 @@
     {
       "country": "Japan (Tokyo)",
       "deal": "¥25/mo",
-      "discount": "Restocked 19 Dec, stock sufficient",
+      "discount": "Sold out 21 Dec (restocked 19 Dec)",
       "plan": "Tokyo Nano",
       "provider": "YT.NET",
       "regular": "Core ¥45/mo, Turbo ¥68/mo",
-      "source": "cloud.yt.net, 19 Dec 2026",
-      "status": "live",
+      "source": "cloud.yt.net, 21 Dec 2026",
+      "status": "ended",
       "url": "https://cloud.yt.net/server/jp-bgp",
-      "window": "Out of stock 17-18 Dec, restocked 19 Dec 2026 stock sufficient; Core ¥45/mo, Turbo ¥68/mo"
+      "window": "Restocked 19 Dec 2026, sold out again 21 Dec; Core ¥45/mo, Turbo ¥68/mo in stock. ~¥300/yr, over the ~$28/yr Japan budget — stock context only"
     },
     {
       "country": "Moldova (Chișinău)",
@@ -222,20 +222,32 @@
     },
     {
       "country": "Japan",
-      "deal": "¥14.99/mo",
-      "discount": "JPHyper-Lite, orderable 18 Dec",
+      "deal": "¥149.99/yr annual (¥14.99/mo)",
+      "discount": "JPHyper-Lite, orderable 21 Dec",
       "plan": "JPHyper-Lite 1vCPU/1.5GB/10GB/1TB",
       "provider": "AkileCloud",
       "regular": "",
-      "source": "akile.ai/vps/japan, 18 Dec 2026",
+      "source": "akile.ai/vps/japan, 21 Dec 2026",
       "status": "live",
       "url": "https://akile.ai/vps/japan",
-      "window": "Order Now shown 18 Dec 2026; currency shown as ¥, payment unverified; page data updated 2026-11-27"
+      "window": "Order Now 21 Dec 2026; annual ¥149.99/yr within ~$28/yr Japan budget; currency shown as ¥, payment unverified"
+    },
+    {
+      "country": "UK / US (NAT)",
+      "deal": "$6.99/yr",
+      "discount": "New NAT KVM launch 21 Dec",
+      "plan": "NAT KVM",
+      "provider": "natvps.cc",
+      "regular": "NAT LXC 256MB $5.50/yr, 512MB $7/yr",
+      "source": "natvps.cc, 21 Dec 2026",
+      "status": "live",
+      "url": "https://natvps.cc/",
+      "window": "NAT-only, Visa shown"
     }
   ],
   "meta": {
-    "currency_note": "Prices are list prices as of 19 Dec 2026. Annual prices are per year; monthly prices are per month.",
-    "last_checked": "2026-12-19",
+    "currency_note": "Prices are list prices as of 21 Dec 2026. Annual prices are per year; monthly prices are per month.",
+    "last_checked": "2026-12-21",
     "rules": "US / Singapore VPS for an individual customer (IC). Visa is best, UnionPay via a Chinese friend is OK; crypto-only deals count as unusable. A deal is only listed as live once verified on the provider's own page.",
     "site": "VPS Monitor",
     "sources": {
