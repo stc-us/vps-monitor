@@ -187,14 +187,14 @@
     {
       "country": "Japan (Tokyo)",
       "deal": "¥25/mo",
-      "discount": "Sold out 21 Dec (restocked 19 Dec)",
+      "discount": "Restocked 21 Dec, low stock",
       "plan": "Tokyo Nano",
       "provider": "YT.NET",
       "regular": "Core ¥45/mo, Turbo ¥68/mo",
-      "source": "cloud.yt.net, 21 Dec 2026",
-      "status": "ended",
+      "source": "cloud.yt.net, 21 Dec 2026 PST check",
+      "status": "live",
       "url": "https://cloud.yt.net/server/jp-bgp",
-      "window": "Restocked 19 Dec 2026, sold out again 21 Dec; Core ¥45/mo, Turbo ¥68/mo in stock. ~¥300/yr, over the ~$28/yr Japan budget — stock context only"
+      "window": "Sold out early 21 Dec, restocked low stock later 21 Dec; Core ¥45/mo, Turbo ¥68/mo in stock. ~¥300/yr, over the ~$28/yr Japan budget — stock context only"
     },
     {
       "country": "Moldova (Chișinău)",
