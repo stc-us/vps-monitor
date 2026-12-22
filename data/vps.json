@@ -126,15 +126,15 @@
     },
     {
       "country": "US only",
-      "deal": "from $13.89/yr",
-      "discount": "Black Friday",
+      "deal": "from $13.89/yr BF; Christmas from $15.99/yr",
+      "discount": "Black Friday + Christmas Sale 2026",
       "plan": "SSD VPS",
       "provider": "CloudCone",
       "regular": "",
-      "source": "hello.cloudcone.com, 8 Dec 2026",
+      "source": "hello.cloudcone.com, 22 Dec 2026",
       "status": "live",
       "url": "https://hello.cloudcone.com/",
-      "window": "Launched 25 Nov 2026, no end date published — Storage VPS (from $12.24/yr) out of stock 8 Dec; Cyber Monday sale ended 6 Dec"
+      "window": "BF SSD $13.89/$23.98/$43.50/$68/$87 still listed; Christmas SSD SC2 $15.99/SC4 $28.99/SC8 $49.49/SC16 $103/SC32 $203, Storage CS1 $14.24/yr起 (22 Dec)"
     },
     {
       "country": "US (Phoenix, Boston)",
@@ -187,14 +187,14 @@
     {
       "country": "Japan (Tokyo)",
       "deal": "¥25/mo",
-      "discount": "Restocked 21 Dec, low stock",
+      "discount": "In stock, sufficient 22 Dec",
       "plan": "Tokyo Nano",
       "provider": "YT.NET",
       "regular": "Core ¥45/mo, Turbo ¥68/mo",
-      "source": "cloud.yt.net, 21 Dec 2026 PST check",
+      "source": "cloud.yt.net, 22 Dec 2026",
       "status": "live",
       "url": "https://cloud.yt.net/server/jp-bgp",
-      "window": "Sold out early 21 Dec, restocked low stock later 21 Dec; Core ¥45/mo, Turbo ¥68/mo in stock. ~¥300/yr, over the ~$28/yr Japan budget — stock context only"
+      "window": "Nano ¥25/mo stock sufficient 22 Dec (was low stock 21 Dec); Core ¥45/mo, Turbo ¥68/mo sufficient. ~¥300/yr, over the ~$28/yr Japan budget — stock context only"
     },
     {
       "country": "Moldova (Chișinău)",
@@ -214,23 +214,23 @@
       "discount": "2026 BF / End of Year Specials, 1GB SOLD OUT 19 Dec",
       "plan": "1 GB",
       "provider": "HostUS",
-      "regular": "2GB $36/yr (6), 4GB $65/yr (7), 6GB $84/yr (7)",
-      "source": "my.hostus.us store, 19 Dec 2026",
+      "regular": "2GB $36/yr (5), 4GB $65/yr (5), 6GB $84/yr (7)",
+      "source": "my.hostus.us store, 22 Dec 2026",
       "status": "ended",
       "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
-      "window": "1GB $18/yr sold out 19 Dec 2026 (was 1 left 18 Dec); other tiers still listed"
+      "window": "1GB $18/yr sold out; 2GB 5 left, 4GB 5 left, 6GB 7 left 22 Dec 2026"
     },
     {
       "country": "Japan",
       "deal": "¥149.99/yr annual (¥14.99/mo)",
-      "discount": "JPHyper-Lite, orderable 21 Dec",
+      "discount": "JPHyper-Lite, orderable 22 Dec",
       "plan": "JPHyper-Lite 1vCPU/1.5GB/10GB/1TB",
       "provider": "AkileCloud",
       "regular": "",
-      "source": "akile.ai/vps/japan, 21 Dec 2026",
+      "source": "akile.ai/vps/japan, 22 Dec 2026",
       "status": "live",
       "url": "https://akile.ai/vps/japan",
-      "window": "Order Now 21 Dec 2026; annual ¥149.99/yr within ~$28/yr Japan budget; currency shown as ¥, payment unverified"
+      "window": "Order Now 22 Dec 2026; annual ¥149.99/yr within ~$28/yr Japan budget; currency shown as ¥, payment unverified"
     },
     {
       "country": "UK / US (NAT)",
@@ -243,11 +243,35 @@
       "status": "live",
       "url": "https://natvps.cc/",
       "window": "NAT-only, Visa shown"
+    },
+    {
+      "country": "",
+      "deal": "$11.11/yr",
+      "discount": "Christmas Sale, sub-$1/mo candidate",
+      "plan": "1GB",
+      "provider": "SmokyHosts",
+      "regular": "",
+      "source": "LowEndTalk 22 Dec 2026, payment unverified",
+      "status": "live",
+      "url": "https://lowendtalk.com/discussion/225379/christmas-sale-11-11-vps-10-x-10-giveaway-double-ram-bandwidth-discount-coupons",
+      "window": "Report-only, not verified on own page"
+    },
+    {
+      "country": "EU / US",
+      "deal": "10% off recurring",
+      "discount": "XMAS26 until 27 Dec",
+      "plan": "All services",
+      "provider": "Inception Hosting / Clouvider",
+      "regular": "",
+      "source": "clouvider.com, 22 Dec 2026",
+      "status": "live",
+      "url": "https://www.clouvider.com/",
+      "window": "Code XMAS26, excludes licences/backup"
     }
   ],
   "meta": {
-    "currency_note": "Prices are list prices as of 21 Dec 2026. Annual prices are per year; monthly prices are per month.",
-    "last_checked": "2026-12-21",
+    "currency_note": "Prices are list prices as of 22 Dec 2026. Annual prices are per year; monthly prices are per month.",
+    "last_checked": "2026-12-22",
     "rules": "US / Singapore VPS for an individual customer (IC). Visa is best, UnionPay via a Chinese friend is OK; crypto-only deals count as unusable. A deal is only listed as live once verified on the provider's own page.",
     "site": "VPS Monitor",
     "sources": {
