@@ -245,16 +245,16 @@
       "window": "NAT-only, Visa shown"
     },
     {
-      "country": "",
+      "country": "US (Kansas)",
       "deal": "$11.11/yr",
-      "discount": "Christmas Sale, sub-$1/mo candidate",
-      "plan": "1GB",
+      "discount": "Christmas Sale, sub-$1/mo, NO IPv4",
+      "plan": "1GB IPv6-only Mini",
       "provider": "SmokyHosts",
       "regular": "",
-      "source": "LowEndTalk 22 Dec 2026, payment unverified",
+      "source": "LowEndTalk 22 Dec 2026, verified in thread",
       "status": "live",
       "url": "https://lowendtalk.com/discussion/225379/christmas-sale-11-11-vps-10-x-10-giveaway-double-ram-bandwidth-discount-coupons",
-      "window": "Report-only, not verified on own page"
+      "window": "IPv6-only, no IPv4; 500GB (1TB if order ID posted); coupon 1111; no refunds; report-only"
     },
     {
       "country": "EU / US",
