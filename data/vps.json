@@ -131,10 +131,10 @@
       "plan": "SSD VPS",
       "provider": "CloudCone",
       "regular": "",
-      "source": "hello.cloudcone.com, 23 Dec 2026",
+      "source": "hello.cloudcone.com, 25 Dec 2026",
       "status": "live",
       "url": "https://hello.cloudcone.com/",
-      "window": "BF SSD $13.89/$23.98/$43.50/$68/$87 still listed; Christmas SSD SC2 $15.99/SC4 $28.99/SC8 $49.49/SC16 $103/SC32 $203, Storage CS1 $14.24/yr起 (23 Dec)"
+      "window": "Christmas pages public 25 Dec; Christmas SSD $15.99/$28.99/$49.49/$103/$203, Storage from $14.24/yr; BF pages still linked"
     },
     {
       "country": "US (Phoenix, Boston)",
@@ -162,27 +162,27 @@
     },
     {
       "country": "US (Los Angeles, Buffalo)",
-      "deal": "$9.88/yr BF (Super Sale $10.88/yr)",
-      "discount": "Black Friday page still live 24 Dec PST; Super Sale countdown rolled",
+      "deal": "$9.88/yr BF",
+      "discount": "Black Friday page live 25 Dec; Super Sale ended",
       "plan": "Promo VPS Saver BF 1vCPU/1GB/10GB/2TB",
       "provider": "DediRock",
-      "regular": "BF Economy $16.88/yr, Value $29.88/yr; Super Sale $10.88/$17.88/$31.88 lower specs",
-      "source": "dedirock.com/black-friday, 24 Dec 2026 PST",
+      "regular": "BF Economy $17.68/yr, Value $27.68/yr",
+      "source": "dedirock.com/black-friday, 25 Dec 2026",
       "status": "live",
       "url": "https://dedirock.com/black-friday/",
-      "window": "BF page live 24 Dec 15:53 UTC; Super Sale countdown 8h16m left (~00:10 UTC 25 Dec); sub-$1 report-only, data-loss history"
+      "window": "BF $9.88/$17.68/$27.68/yr 25 Dec; sub-$1 report-only, data-loss history"
     },
     {
       "country": "US",
       "deal": "~$9/yr ($0.75/mo起)",
       "discount": "Black Friday",
-      "plan": "768MB/15GB/20TB; 2GB/30GB/20TB; 4GB/60GB/20TB",
+      "plan": "768MB/15GB/20TB; 2GB/30GB/20TB; 4GB/80GB/20TB",
       "provider": "ChicagoVPS",
       "regular": "2GB $1.08/mo起, 4GB $2.17/mo起",
-      "source": "ChicagoVPS own store, 24 Dec 2026",
+      "source": "ChicagoVPS own store, 25 Dec 2026",
       "status": "live",
       "url": "https://billing.chicagovps.net/index.php?rp=/store/blackfriday-specials",
-      "window": "BF list confirmed 24 Dec 2026 PST, Order Now; starting-from prices, billing term/payment not checkout-verified"
+      "window": "BF list 25 Dec 2026, Order Now; 4GB disk 80GB listed (60GB 24 Dec); payment not checkout-verified"
     },
     {
       "country": "Japan (Tokyo)",
@@ -214,23 +214,23 @@
       "discount": "2026 BF / End of Year Specials, 1GB SOLD OUT 19 Dec",
       "plan": "1 GB",
       "provider": "HostUS",
-      "regular": "2GB $36/yr (2), 4GB $65/yr (5), 6GB $84/yr (7)",
-      "source": "my.hostus.us store, 24 Dec 2026",
+      "regular": "2GB $36/yr (2), 4GB $65/yr (4), 6GB $84/yr (7)",
+      "source": "my.hostus.us store, 25 Dec 2026",
       "status": "ended",
       "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
-      "window": "1GB $18/yr sold out; 2GB 2 left, 4GB 5 left, 6GB 7 left 24 Dec 2026 PST"
+      "window": "1GB $18/yr sold out; 2GB 2 left, 4GB 4 left, 6GB 7 left 25 Dec 2026"
     },
     {
       "country": "Japan",
       "deal": "¥149.99/yr annual (¥14.99/mo)",
-      "discount": "JPHyper-Lite, orderable 22 Dec",
+      "discount": "JPHyper-Lite, orderable 25 Dec",
       "plan": "JPHyper-Lite 1vCPU/1.5GB/10GB/1TB",
       "provider": "AkileCloud",
       "regular": "",
-      "source": "akile.ai/vps/japan, 24 Dec 2026",
+      "source": "akile.ai/vps/japan, 25 Dec 2026",
       "status": "live",
       "url": "https://akile.ai/vps/japan",
-      "window": "Order Now 24 Dec 2026; annual ¥149.99/yr within ~$28/yr Japan budget; currency shown as ¥, payment unverified"
+      "window": "Order Now 25 Dec 2026; annual ¥149.99/yr within ~$28/yr Japan budget; payment unverified"
     },
     {
       "country": "UK / US (NAT)",
@@ -270,8 +270,8 @@
     }
   ],
   "meta": {
-    "currency_note": "Prices are list prices as of 24 Dec 2026. Annual prices are per year; monthly prices are per month.",
-    "last_checked": "2026-12-24",
+    "currency_note": "Prices are list prices as of 25 Dec 2026. Annual prices are per year; monthly prices are per month.",
+    "last_checked": "2026-12-25",
     "rules": "US / Singapore VPS for an individual customer (IC). Visa is best, UnionPay via a Chinese friend is OK; crypto-only deals count as unusable. A deal is only listed as live once verified on the provider's own page.",
     "site": "VPS Monitor",
     "sources": {
