@@ -119,7 +119,7 @@
       "plan": "Cloud VPS 4",
       "provider": "Contabo",
       "regular": "$7.70/mo",
-      "source": "Contabo live configurator, 8 Dec 2026",
+      "source": "Contabo live configurator, 28 Dec 2026",
       "status": "live",
       "url": "https://contabo.com/en-us/vps/cloud-vps-core-4",
       "window": "Discount cut 20% -> 10% on 8 Dec 2026; no end date published"
@@ -131,10 +131,10 @@
       "plan": "SSD VPS",
       "provider": "CloudCone",
       "regular": "",
-      "source": "hello.cloudcone.com, 26 Dec 2026",
+      "source": "hello.cloudcone.com, 228 Dec 2026",
       "status": "live",
       "url": "https://hello.cloudcone.com/",
-      "window": "BF SSD page 'This Sale Has Ended' 26 Dec; Christmas SSD $15.99/$28.99/$49.49/$103/$203, Storage $14.24/$21.66/$40.88/$77.26/yr orderable"
+      "window": "BF SSD page 'This Sale Has Ended' 28 Dec; Christmas SSD $15.99/$28.99/$49.49/$103/$203, Storage $14.24/$21.66/$40.88/$77.26/yr orderable"
     },
     {
       "country": "US (Phoenix, Boston)",
@@ -167,10 +167,10 @@
       "plan": "Saver 1GB/20GB; Economy 2GB/40GB $17.88; Value 4GB/60GB $31.88",
       "provider": "DediRock",
       "regular": "BF page was $9.88/$17.68/$27.68/yr",
-      "source": "dedirock.com/KVMSuperSale, 26 Dec 2026",
+      "source": "dedirock.com/KVMSuperSale, 228 Dec 2026",
       "status": "live",
       "url": "https://dedirock.com/KVMSuperSale/",
-      "window": "Super Sale $10.88/$17.88/$31.88/yr 26 Dec; sub-$1 report-only, data-loss history"
+      "window": "Super Sale $10.88/$17.88/$31.88/yr 28 Dec; sub-$1 report-only, data-loss history"
     },
     {
       "country": "US",
@@ -179,10 +179,10 @@
       "plan": "768MB/1vCPU/15GB; 2GB/2vCPU/30GB; 4GB/3vCPU/80GB, Unmetered",
       "provider": "ChicagoVPS",
       "regular": "2GB $13/yr, 4GB $26/yr",
-      "source": "chicagovps.net/cyber-monday-sale, 26 Dec 2026",
+      "source": "chicagovps.net/cyber-monday-sale, 228 Dec 2026",
       "status": "live",
       "url": "https://www.chicagovps.net/cyber-monday-sale",
-      "window": "Order Now 26 Dec; bandwidth listed Unmetered (was 20TB); payment not checkout-verified"
+      "window": "Order Now 28 Dec; bandwidth listed Unmetered (was 20TB); payment not checkout-verified"
     },
     {
       "country": "Japan (Tokyo)",
@@ -191,34 +191,34 @@
       "plan": "Tokyo Nano",
       "provider": "YT.NET",
       "regular": "Core ¥45/mo, Turbo ¥68/mo",
-      "source": "cloud.yt.net, 26 Dec 2026",
+      "source": "cloud.yt.net, 228 Dec 2026",
       "status": "live",
       "url": "https://cloud.yt.net/server/jp-bgp",
-      "window": "Nano ¥25/mo, Core ¥45/mo, Turbo ¥68/mo all sufficient 26 Dec. ~¥300/yr, over ~$28/yr Japan budget — stock context only"
+      "window": "Nano ¥25/mo, Core ¥45/mo, Turbo ¥68/mo all sufficient 28 Dec. ~¥300/yr, over ~$28/yr Japan budget — stock context only"
     },
     {
       "country": "Moldova (Chișinău)",
       "deal": "€9.90 first year with AVAXMAS (€11/yr list)",
       "discount": "Tier-R candidate",
-      "plan": "VPS Nano 512MB",
+      "plan": "VPS Nano 1GB",
       "provider": "AVAHost",
       "regular": "",
-      "source": "ava.hosting checkout, 18 Dec 2026",
+      "source": "ava.hosting/vps/vps-nano, 28 Dec 2026",
       "status": "live",
       "url": "https://ava.hosting/vps/vps-nano/",
-      "window": "KVM, dedicated IPv4, unlimited @100 Mbps, Visa accepted; AVAXMAS 10% one-time confirmed 18 Dec"
+      "window": "KVM, orderable 28 Dec, Visa/MC/PayPal shown; AVAXMAS not shown, validity unverified"
     },
     {
       "country": "Dallas/Atlanta/Chicago/LA/DC/London/Frankfurt/Amsterdam/Hong Kong",
       "deal": "$18/yr",
-      "discount": "2026 BF / End of Year Specials, 1GB SOLD OUT 19 Dec",
+      "discount": "2026 BF / End of Year Specials, 1GB+2GB SOLD OUT 28 Dec",
       "plan": "1 GB",
       "provider": "HostUS",
-      "regular": "2GB $36/yr (1), 4GB $65/yr (4), 6GB $84/yr (7)",
-      "source": "my.hostus.us store, 26 Dec 2026",
+      "regular": "2GB $36/yr (0, sold out), 4GB $65/yr (2), 6GB $84/yr (7)",
+      "source": "my.hostus.us store, 28 Dec 2026",
       "status": "ended",
       "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
-      "window": "1GB $18/yr sold out; 2GB 1 left, 4GB 4 left, 6GB 7 left 26 Dec 2026"
+      "window": "1GB $18/yr and 2GB $36/yr sold out; 4GB 2 left, 6GB 7 left 28 Dec 2026"
     },
     {
       "country": "Japan",
@@ -227,10 +227,10 @@
       "plan": "JPHyper-Lite 1vCPU/1.5GB/10GB/1TB",
       "provider": "AkileCloud",
       "regular": "",
-      "source": "akile.ai/vps/japan, 26 Dec 2026",
+      "source": "akile.ai/vps/japan, 228 Dec 2026",
       "status": "live",
       "url": "https://akile.ai/vps/japan",
-      "window": "Orderable 26 Dec 2026; annual ¥149.99/yr within ~$28/yr Japan budget; payment unverified"
+      "window": "Orderable 28 Dec 2026; annual ¥149.99/yr within ~$28/yr Japan budget; payment unverified"
     },
     {
       "country": "UK / US (NAT)",
@@ -251,10 +251,10 @@
       "plan": "1GB IPv6-only Mini",
       "provider": "SmokyHosts",
       "regular": "",
-      "source": "LowEndTalk 22 Dec 2026, verified in thread",
-      "status": "live",
+      "source": "smokyhosts.com order page, 28 Dec 2026",
+      "status": "ended",
       "url": "https://lowendtalk.com/discussion/225379/christmas-sale-11-11-vps-10-x-10-giveaway-double-ram-bandwidth-discount-coupons",
-      "window": "IPv6-only, no IPv4; 500GB (1TB if order ID posted); coupon 1111; no refunds; report-only"
+      "window": "IPv6-only, no IPv4; order page OUT OF STOCK 28 Dec, $11.11 coupon unverified; record-only"
     },
     {
       "country": "EU / US",
@@ -263,15 +263,27 @@
       "plan": "All services",
       "provider": "Inception Hosting / Clouvider",
       "regular": "",
-      "source": "clouvider.com, 23 Dec 2026",
+      "source": "clouvider.com, 28 Dec 2026",
       "status": "live",
       "url": "https://www.clouvider.com/",
-      "window": "Code XMAS26, excludes licences/backup"
+      "window": "Code XMAS26 banner \"until 27 Dec\" still shown 28 Dec; validity unknown without checkout"
+    },
+    {
+      "country": "US (Buffalo NY; LA mid-Feb 2027)",
+      "deal": "$7/yr 512MB IPv6-only; $10/yr 1GB IPv6-only; $15/yr 1GB IPv4",
+      "discount": "New Year 2027, sub-$1 report-only",
+      "plan": "512MB/15GB and 1GB/30GB, 30TB claimed",
+      "provider": "CentrixNodes",
+      "regular": "",
+      "source": "LowEndTalk 225615, 27 Dec 2026",
+      "status": "live",
+      "url": "https://lowendtalk.com/discussion/225615/us-new-year-2027-vps-0-75-mo-7-yr-free-bgp-30tb-bw-la-expansion",
+      "window": "IPv6-only at sub-$1 tiers, no Tier-R value; IPv4 $15/yr over cap; payment not stated; record-only"
     }
   ],
   "meta": {
-    "currency_note": "Prices are list prices as of 26 Dec 2026. Annual prices are per year; monthly prices are per month.",
-    "last_checked": "2026-12-26",
+    "currency_note": "Prices are list prices as of 28 Dec 2026. Annual prices are per year; monthly prices are per month.",
+    "last_checked": "2026-12-28",
     "rules": "US / Singapore VPS for an individual customer (IC). Visa is best, UnionPay via a Chinese friend is OK; crypto-only deals count as unusable. A deal is only listed as live once verified on the provider's own page.",
     "site": "VPS Monitor",
     "sources": {
