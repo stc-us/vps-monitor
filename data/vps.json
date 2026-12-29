@@ -143,10 +143,10 @@
       "plan": "KVM 1",
       "provider": "Hostinger",
       "regular": "$11.99/mo renewal",
-      "source": "Hostinger VPS page, 15 Dec 2026",
+      "source": "Hostinger VPS page, 29 Dec 2026",
       "status": "ended",
       "url": "https://www.hostinger.com/pricing/vps-hosting",
-      "window": "19 Oct – 14 Dec 2026 (ended; KVM 1 price unchanged 15 Dec)"
+      "window": "19 Oct – 14 Dec 2026 (ended; KVM 1 $6.49/mo unchanged, KVM 2 $8.79/mo renews $13.99 on 29 Dec)"
     },
     {
       "country": "US (LA, NY)",
@@ -163,14 +163,14 @@
     {
       "country": "US (Los Angeles, Buffalo)",
       "deal": "$10.88/yr Super Sale",
-      "discount": "KVM Super Sale, countdown resetting (~6h44m at 28 Dec PST check)",
-      "plan": "Saver 1GB/20GB; Economy 2GB/40GB $17.88; Value 3GB/60GB $31.88",
+      "discount": "KVM Super Sale, countdown resetting",
+      "plan": "Saver 1GB/10GB; Economy 2GB/20GB $17.88; Value 3GB/40GB $31.88",
       "provider": "DediRock",
       "regular": "BF page was $9.88/$17.68/$27.68/yr",
-      "source": "dedirock.com/KVMSuperSale, 28 Dec 2026 PST",
+      "source": "dedirock.com/KVMSuperSale, 29 Dec 2026",
       "status": "live",
       "url": "https://dedirock.com/KVMSuperSale/",
-      "window": "Super Sale $10.88/$17.88/$31.88/yr 28 Dec PST; sub-$1 report-only, data-loss history"
+      "window": "Super Sale $10.88/$17.88/$31.88/yr 29 Dec; storage 10/20/40GB (corrects 28 Dec record); sub-$1 report-only, data-loss history"
     },
     {
       "country": "US",
@@ -230,7 +230,7 @@
       "source": "akile.ai/vps/japan, 28 Dec 2026",
       "status": "live",
       "url": "https://akile.ai/vps/japan",
-      "window": "Orderable 28 Dec CST; annual ¥149.99/yr within ~$28/yr Japan budget; payment unverified; not re-verified 28 Dec PST (Cloudflare)"
+      "window": "Orderable 28 Dec CST; annual ¥149.99/yr within ~$28/yr Japan budget; payment unverified; Cloudflare-unknown 28-29 Dec"
     },
     {
       "country": "UK / US (NAT)",
@@ -246,15 +246,15 @@
     },
     {
       "country": "US (Kansas)",
-      "deal": "$11.11/yr",
-      "discount": "Christmas Sale, sub-$1/mo, NO IPv4",
+      "deal": "$1.95/mo IPv6-only Mini",
+      "discount": "IPv6-only, NO IPv4",
       "plan": "1GB IPv6-only Mini",
       "provider": "SmokyHosts",
       "regular": "",
-      "source": "smokyhosts.com order page, 28 Dec 2026",
-      "status": "ended",
+      "source": "smokyhosts.com/ipv6-vps, 29 Dec 2026",
+      "status": "live",
       "url": "https://lowendtalk.com/discussion/225379/christmas-sale-11-11-vps-10-x-10-giveaway-double-ram-bandwidth-discount-coupons",
-      "window": "IPv6-only, no IPv4; order page OUT OF STOCK 28 Dec, $11.11 coupon unverified; record-only"
+      "window": "IPv6-only 512MB/15GB Mini Order Now $1.95/mo 29 Dec (was out of stock); cart not tested; record-only"
     },
     {
       "country": "EU / US",
@@ -279,11 +279,23 @@
       "status": "live",
       "url": "https://lowendtalk.com/discussion/225615/us-new-year-2027-vps-0-75-mo-7-yr-free-bgp-30tb-bw-la-expansion",
       "window": "IPv6-only at sub-$1 tiers, no Tier-R value; IPv4 $15/yr over cap; payment not stated; record-only; tiers not found on provider VPS page 28 Dec PST"
+    },
+    {
+      "country": "Japan",
+      "deal": "$9.99/yr",
+      "discount": "Christmas & New Year 2027, IPv6-only",
+      "plan": "Japan LXC IPv6-only 1core/1GB/7GB NVMe/1TB; Japan NAT 256MB $5.50/yr",
+      "provider": "KhanWebHost",
+      "regular": "",
+      "source": "khanwebhost.com cart + LowEndTalk 225679, 29 Dec 2026",
+      "status": "live",
+      "url": "https://lowendtalk.com/discussion/225679/khanwebhost-christmas-new-year-2027-mega-deals-from-5-year",
+      "window": "Within ~$28/yr Japan budget but IPv6-only/NAT + dissolved-entity risk; payment not checkout-verified; record-only"
     }
   ],
   "meta": {
-    "currency_note": "Prices are list prices as of 28 Dec 2026. Annual prices are per year; monthly prices are per month.",
-    "last_checked": "2026-12-28",
+    "currency_note": "Prices are list prices as of 29 Dec 2026. Annual prices are per year; monthly prices are per month.",
+    "last_checked": "2026-12-29",
     "rules": "US / Singapore VPS for an individual customer (IC). Visa is best, UnionPay via a Chinese friend is OK; crypto-only deals count as unusable. A deal is only listed as live once verified on the provider's own page.",
     "site": "VPS Monitor",
     "sources": {
