@@ -143,10 +143,10 @@
       "plan": "KVM 1",
       "provider": "Hostinger",
       "regular": "$11.99/mo renewal",
-      "source": "Hostinger VPS page, 29 Dec 2026",
+      "source": "Hostinger VPS page, 30 Dec 2026",
       "status": "ended",
       "url": "https://www.hostinger.com/pricing/vps-hosting",
-      "window": "19 Oct – 14 Dec 2026 (ended; KVM 1 $6.49/mo unchanged, KVM 2 $8.79/mo renews $13.99 on 29 Dec)"
+      "window": "KVM 1 $6.49/mo renews $11.99; KVM 2 $8.79/mo renews $14.99 (was $13.99) on 30 Dec; no New Year label"
     },
     {
       "country": "US (LA, NY)",
@@ -187,14 +187,14 @@
     {
       "country": "Japan (Tokyo)",
       "deal": "¥25/mo",
-      "discount": "Nano/Core sufficient, Turbo out of stock 28 Dec PST",
+      "discount": "All Tokyo tiers out of stock 30 Dec",
       "plan": "Tokyo Nano",
       "provider": "YT.NET",
       "regular": "Core ¥45/mo, Turbo ¥68/mo",
-      "source": "cloud.yt.net, 28 Dec 2026 PST",
-      "status": "live",
+      "source": "cloud.yt.net, 30 Dec 2026",
+      "status": "ended",
       "url": "https://cloud.yt.net/server/jp-bgp",
-      "window": "Nano ¥25/mo (¥250/yr), Core ¥45/mo sufficient, Turbo ¥68/mo OUT OF STOCK 28 Dec PST. Nano ~¥250/yr, over ~$28/yr Japan budget — stock context only"
+      "window": "Nano ¥25/mo, Core ¥45/mo, Turbo ¥68/mo ALL OUT OF STOCK 30 Dec 2026. Nano ~¥250/yr, over ~$28/yr Japan budget — stock context only"
     },
     {
       "country": "Moldova (Chișinău)",
@@ -211,14 +211,14 @@
     {
       "country": "Dallas/Atlanta/Chicago/LA/DC/London/Frankfurt/Amsterdam/Hong Kong",
       "deal": "$18/yr",
-      "discount": "2026 BF / End of Year Specials, 1GB+2GB SOLD OUT 28 Dec",
+      "discount": "2026 BF / End of Year Specials, 1GB+2GB SOLD OUT",
       "plan": "1 GB",
       "provider": "HostUS",
-      "regular": "2GB $36/yr (0, sold out), 4GB $65/yr (2), 6GB $84/yr (6)",
-      "source": "my.hostus.us store, 28 Dec 2026 PST",
+      "regular": "2GB $36/yr (0, sold out), 4GB $65/yr (2), 6GB $84/yr (5)",
+      "source": "my.hostus.us store, 30 Dec 2026",
       "status": "ended",
       "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
-      "window": "1GB $18/yr and 2GB $36/yr sold out; 4GB 2 left, 6GB 6 left 28 Dec 2026 PST"
+      "window": "1GB $18/yr and 2GB $36/yr sold out; 4GB 2 left, 6GB 5 left 30 Dec 2026"
     },
     {
       "country": "Japan",
@@ -284,18 +284,18 @@
       "country": "Japan",
       "deal": "$9.99/yr",
       "discount": "Christmas & New Year 2027, IPv6-only",
-      "plan": "Japan LXC IPv6-only 1core/1GB/7GB NVMe/1TB; Japan NAT 256MB $5.50/yr",
+      "plan": "Japan LXC IPv6-only 1core/1GB/7GB NVMe/1TB $9.99/yr (not re-verified 30 Dec); Japan NAT 256MB $6.99/yr, 0 available",
       "provider": "KhanWebHost",
       "regular": "",
-      "source": "khanwebhost.com cart + LowEndTalk 225679, 29 Dec 2026",
+      "source": "khanwebhost.com store, 30 Dec 2026",
       "status": "live",
       "url": "https://lowendtalk.com/discussion/225679/khanwebhost-christmas-new-year-2027-mega-deals-from-5-year",
-      "window": "Within ~$28/yr Japan budget but IPv6-only/NAT + dissolved-entity risk; payment not checkout-verified; record-only"
+      "window": "Within ~$28/yr Japan budget but IPv6-only/NAT + dissolved-entity risk; NAT promo $5.50/yr gone, 0 stock 30 Dec; payment not checkout-verified; record-only"
     }
   ],
   "meta": {
-    "currency_note": "Prices are list prices as of 29 Dec 2026. Annual prices are per year; monthly prices are per month.",
-    "last_checked": "2026-12-29",
+    "currency_note": "Prices are list prices as of 30 Dec 2026. Annual prices are per year; monthly prices are per month.",
+    "last_checked": "2026-12-30",
     "rules": "US / Singapore VPS for an individual customer (IC). Visa is best, UnionPay via a Chinese friend is OK; crypto-only deals count as unusable. A deal is only listed as live once verified on the provider's own page.",
     "site": "VPS Monitor",
     "sources": {
