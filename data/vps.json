@@ -131,7 +131,7 @@
       "plan": "SSD VPS",
       "provider": "CloudCone",
       "regular": "",
-      "source": "hello.cloudcone.com, 31 Dec 2026",
+      "source": "hello.cloudcone.com, 2 Jan 2027",
       "status": "live",
       "url": "https://hello.cloudcone.com/",
       "window": "BF SSD page 'This Sale Has Ended' 28 Dec; Christmas SSD $15.99/$28.99/$49.49/$103/$203, Storage $14.24/$21.66/$40.88/$77.26/yr orderable"
@@ -179,7 +179,7 @@
       "plan": "768MB/1vCPU/15GB; 2GB/2vCPU/30GB; 4GB/3vCPU/80GB, Unmetered",
       "provider": "ChicagoVPS",
       "regular": "2GB $13/yr, 4GB $26/yr",
-      "source": "chicagovps.net/cyber-monday-sale, 31 Dec 2026",
+      "source": "chicagovps.net/cyber-monday-sale, 2 Jan 2027",
       "status": "live",
       "url": "https://www.chicagovps.net/cyber-monday-sale",
       "window": "Order Now 28 Dec; bandwidth listed Unmetered (was 20TB); payment not checkout-verified"
@@ -187,14 +187,14 @@
     {
       "country": "Japan (Tokyo)",
       "deal": "¥25/mo",
-      "discount": "Restocked low quantity 31 Dec",
+      "discount": "Nano out of stock 2 Jan; Core/Turbo low stock",
       "plan": "Tokyo Nano",
       "provider": "YT.NET",
       "regular": "Core ¥45/mo, Turbo ¥68/mo",
-      "source": "cloud.yt.net, 31 Dec 2026",
+      "source": "cloud.yt.net, 2 Jan 2027",
       "status": "live",
       "url": "https://cloud.yt.net/server/jp-bgp",
-      "window": "Nano ¥25/mo, Core ¥45/mo, Turbo ¥68/mo restocked low quantity 31 Dec 2026 (all out 30 Dec). Over ~$28/yr Japan budget — stock context only"
+      "window": "Nano ¥25/mo out of stock 2 Jan 2027 (restocked low quantity 31 Dec); Core ¥45/mo, Turbo ¥68/mo orderable low stock. Over ~$28/yr Japan budget — stock context only"
     },
     {
       "country": "Moldova (Chișinău)",
@@ -215,22 +215,22 @@
       "plan": "2GB (1GB sold out)",
       "provider": "HostUS",
       "regular": "2GB $36/yr (0, sold out), 4GB $65/yr (2), 6GB $84/yr (5)",
-      "source": "my.hostus.us, 31 Dec 2026",
+      "source": "my.hostus.us, 2 Jan 2027",
       "status": "live",
       "url": "https://my.hostus.us/store/2026-black-friday-end-of-year-specials",
-      "window": "1GB $18/yr 0, 2GB $36/yr 1 available (was sold out), 4GB $65/yr 2, 6GB $84/yr 5, storage $35/yr 31 Dec 2026"
+      "window": "1GB $18/yr 0, 2GB $36/yr 1, 4GB $65/yr 2, 6GB $84/yr 5, storage $35/yr — unchanged 2 Jan 2027"
     },
     {
       "country": "Japan",
       "deal": "¥149.99/yr annual (¥14.99/mo)",
-      "discount": "JPHyper-Lite, orderable 26 Dec",
+      "discount": "JPHyper-Lite, orderable 2 Jan",
       "plan": "JPHyper-Lite 1vCPU/1.5GB/10GB/1TB",
       "provider": "AkileCloud",
       "regular": "",
-      "source": "akile.ai/vps/japan, 28 Dec 2026",
+      "source": "akile.ai/vps/japan, 2 Jan 2027",
       "status": "live",
       "url": "https://akile.ai/vps/japan",
-      "window": "Orderable 28 Dec CST; annual ¥149.99/yr within ~$28/yr Japan budget; payment unverified; Cloudflare-unknown 28-31 Dec"
+      "window": "Orderable 2 Jan 2027 (page readable after Cloudflare-unknown 28-31 Dec; page data 30 Dec); annual ¥149.99/yr within ~$28/yr Japan budget; payment unverified"
     },
     {
       "country": "UK / US (NAT)",
@@ -287,15 +287,39 @@
       "plan": "Japan LXC IPv6-only 1core/1GB/7GB NVMe/1TB $9.99/yr verified orderable 31 Dec; Japan NAT 256MB $6.99/yr 0, 512MB $9.99/yr 44, 1024MB $11.99/yr 13",
       "provider": "KhanWebHost",
       "regular": "",
-      "source": "khanwebhost.com, 31 Dec 2026",
+      "source": "khanwebhost.com, 2 Jan 2027",
       "status": "live",
       "url": "https://lowendtalk.com/discussion/225679/khanwebhost-christmas-new-year-2027-mega-deals-from-5-year",
-      "window": "Within ~$28/yr Japan budget but IPv6-only/NAT + dissolved-entity risk; payment not checkout-verified"
+      "window": "Homepage WordPress critical/database error 2 Jan; store loads, Japan NAT 256MB $6.99/yr 0, 512MB $9.99/yr 44, 1024MB $11.99/yr 13; Japan LXC IPv6-only $9.99/yr not re-located 2 Jan; record-only, dissolved-entity risk"
+    },
+    {
+      "country": "Japan (Tokyo) / Singapore + others",
+      "deal": "$10.08/yr first year",
+      "discount": "Lighthouse new-user, 80% off",
+      "plan": "Lighthouse Starter 2vCPU/2GB/40GB SSD",
+      "provider": "Tencent Cloud",
+      "regular": "$14.28/2yr, $21.42/3yr; renewal not stated",
+      "source": "tencentcloud.com/act/pro/lighthouse, 2 Jan 2027",
+      "status": "live",
+      "url": "https://www.tencentcloud.com/act/pro/lighthouse",
+      "window": "Verified on Tencent own page 2 Jan 2027; first-Lighthouse-purchase only, limit 1; regions incl Tokyo/Singapore; renewal unstated, eligibility/payment unverified; within ~$28/yr Japan budget annualized"
+    },
+    {
+      "country": "Germany (Frankfurt)",
+      "deal": "$12/yr",
+      "discount": "New Year 2027 LET offer, sub-$1 report-only",
+      "plan": "Virtual-1 KVM 1vCPU EPYC/1GB/20GB NVMe/2TB, dedicated IPv4",
+      "provider": "Servitro",
+      "regular": "",
+      "source": "LowEndTalk 225852, 1 Jan 2027",
+      "status": "live",
+      "url": "https://lowendtalk.com/discussion/225852/servitro-happy-new-year-2027-100-giveaway-epyc-ryzen-kvm-vps-from-12-year-in-frankfurt",
+      "window": "New 1 Jan 2027; payment not verified on provider page; report-only, no purchase"
     }
   ],
   "meta": {
-    "currency_note": "Prices are list prices as of 31 Dec 2026. Annual prices are per year; monthly prices are per month.",
-    "last_checked": "2026-12-31",
+    "currency_note": "Prices are list prices as of 2 Jan 2027. Annual prices are per year; monthly prices are per month.",
+    "last_checked": "2027-01-02",
     "rules": "US / Singapore VPS for an individual customer (IC). Visa is best, UnionPay via a Chinese friend is OK; crypto-only deals count as unusable. A deal is only listed as live once verified on the provider's own page.",
     "site": "VPS Monitor",
     "sources": {
