@@ -187,14 +187,14 @@
     {
       "country": "Japan (Tokyo)",
       "deal": "¥25/mo",
-      "discount": "Nano out of stock 2 Jan; Core/Turbo low stock",
+      "discount": "Nano/Core ample stock, Turbo out 2 Jan PST",
       "plan": "Tokyo Nano",
       "provider": "YT.NET",
       "regular": "Core ¥45/mo, Turbo ¥68/mo",
-      "source": "cloud.yt.net, 2 Jan 2027",
+      "source": "cloud.yt.net, 2 Jan 2027 PST",
       "status": "live",
       "url": "https://cloud.yt.net/server/jp-bgp",
-      "window": "Nano ¥25/mo out of stock 2 Jan 2027 (restocked low quantity 31 Dec); Core ¥45/mo, Turbo ¥68/mo orderable low stock. Over ~$28/yr Japan budget — stock context only"
+      "window": "Nano ¥25/mo ample stock 2 Jan 2027 PST (was out of stock earlier 2 Jan); Core ¥45/mo ample, Turbo ¥68/mo out of stock. Over ~$28/yr Japan budget — stock context only"
     },
     {
       "country": "Moldova (Chișinău)",
@@ -284,13 +284,13 @@
       "country": "Japan",
       "deal": "$9.99/yr",
       "discount": "Christmas & New Year 2027, IPv6-only",
-      "plan": "Japan LXC IPv6-only 1core/1GB/7GB NVMe/1TB $9.99/yr verified orderable 31 Dec; Japan NAT 256MB $6.99/yr 0, 512MB $9.99/yr 44, 1024MB $11.99/yr 13",
+      "plan": "Japan LXC IPv6-only 1core/1GB/15GB NVMe/1TB $9.99/yr, 86 available 2 Jan PST; Japan NAT 256MB $5.50/yr 0, 512MB $7.50/yr 44, 1024MB $11.00/yr 13",
       "provider": "KhanWebHost",
       "regular": "",
-      "source": "khanwebhost.com, 2 Jan 2027",
+      "source": "khanwebhost.com, 2 Jan 2027 PST",
       "status": "live",
-      "url": "https://lowendtalk.com/discussion/225679/khanwebhost-christmas-new-year-2027-mega-deals-from-5-year",
-      "window": "Homepage WordPress critical/database error 2 Jan; store loads, Japan NAT 256MB $6.99/yr 0, 512MB $9.99/yr 44, 1024MB $11.99/yr 13; Japan LXC IPv6-only $9.99/yr not re-located 2 Jan; record-only, dissolved-entity risk"
+      "url": "https://khanwebhost.com/store/nat-kvm",
+      "window": "Homepage database error gone 2 Jan PST; LXC IPv6-only $9.99/yr re-located, 86 available; NAT stock 0/44/13 unchanged, prices shown $5.50/$7.50/$11.00/yr (below earlier $6.99/$9.99/$11.99); record-only, dissolved-entity risk"
     },
     {
       "country": "Japan (Tokyo) / Singapore + others",
@@ -308,13 +308,13 @@
       "country": "Germany (Frankfurt)",
       "deal": "$12/yr",
       "discount": "New Year 2027 LET offer, sub-$1 report-only",
-      "plan": "Virtual-1 KVM 1vCPU EPYC/1GB/20GB NVMe/2TB, dedicated IPv4",
+      "plan": "1vCPU/1GB/10GB NVMe/1TB, dedicated IPv4 (own homepage specs)",
       "provider": "Servitro",
       "regular": "",
-      "source": "LowEndTalk 225852, 1 Jan 2027",
+      "source": "servitro.com, 2 Jan 2027 PST (LET 1 Jan)",
       "status": "live",
-      "url": "https://lowendtalk.com/discussion/225852/servitro-happy-new-year-2027-100-giveaway-epyc-ryzen-kvm-vps-from-12-year-in-frankfurt",
-      "window": "New 1 Jan 2027; payment not verified on provider page; report-only, no purchase"
+      "url": "https://servitro.com/",
+      "window": "New 1 Jan 2027; $12/yr orderable on own page, renews same, Visa/MC/Amex via Stripe + PayPal; own-page specs 10GB/1TB differ from LET-posted 20GB/2TB (unconfirmed); report-only, no purchase"
     }
   ],
   "meta": {
